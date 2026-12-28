@@ -1,0 +1,289 @@
+{
+ "checks": {
+  "development": {
+   "cash_error_usd": 5.315536899530571e-11,
+   "decisions": [
+    {
+     "last_joint_report": "2022-09",
+     "max_weight_error": 4.579669976578771e-15,
+     "month": "2023-01",
+     "visible_filings": 143
+    },
+    {
+     "last_joint_report": "2022-09",
+     "max_weight_error": 4.551914400963142e-15,
+     "month": "2023-02",
+     "visible_filings": 143
+    },
+    {
+     "last_joint_report": "2022-09",
+     "max_weight_error": 4.5449755070592346e-15,
+     "month": "2023-03",
+     "visible_filings": 143
+    },
+    {
+     "last_joint_report": "2022-12",
+     "max_weight_error": 4.073130721593543e-14,
+     "month": "2023-04",
+     "visible_filings": 154
+    },
+    {
+     "last_joint_report": "2022-12",
+     "max_weight_error": 5.0362491954558664e-14,
+     "month": "2023-05",
+     "visible_filings": 154
+    },
+    {
+     "last_joint_report": "2022-12",
+     "max_weight_error": 1.157685058927882e-13,
+     "month": "2023-06",
+     "visible_filings": 154
+    },
+    {
+     "last_joint_report": "2023-03",
+     "max_weight_error": 1.092459456231154e-13,
+     "month": "2023-07",
+     "visible_filings": 165
+    },
+    {
+     "last_joint_report": "2023-03",
+     "max_weight_error": 1.0919043447188415e-13,
+     "month": "2023-08",
+     "visible_filings": 165
+    },
+    {
+     "last_joint_report": "2023-03",
+     "max_weight_error": 1.0919043447188415e-13,
+     "month": "2023-09",
+     "visible_filings": 175
+    },
+    {
+     "last_joint_report": "2023-06",
+     "max_weight_error": 8.486961133868931e-14,
+     "month": "2023-10",
+     "visible_filings": 176
+    },
+    {
+     "last_joint_report": "2023-06",
+     "max_weight_error": 8.484879465697759e-14,
+     "month": "2023-11",
+     "visible_filings": 176
+    },
+    {
+     "last_joint_report": "2023-06",
+     "max_weight_error": 8.48557335508815e-14,
+     "month": "2023-12",
+     "visible_filings": 180
+    }
+   ],
+   "max_weight_error": 1.157685058927882e-13
+  },
+  "evaluation": {
+   "cash_error_usd": 9.549649959694761e-11,
+   "decisions": [
+    {
+     "last_joint_report": "2023-09",
+     "max_weight_error": 0.0,
+     "month": "2024-01",
+     "visible_filings": 187
+    },
+    {
+     "last_joint_report": "2023-09",
+     "max_weight_error": 0.0,
+     "month": "2024-02",
+     "visible_filings": 187
+    },
+    {
+     "last_joint_report": "2023-09",
+     "max_weight_error": 0.0,
+     "month": "2024-03",
+     "visible_filings": 187
+    },
+    {
+     "last_joint_report": "2023-12",
+     "max_weight_error": 0.0,
+     "month": "2024-04",
+     "visible_filings": 198
+    },
+    {
+     "last_joint_report": "2023-12",
+     "max_weight_error": 0.0,
+     "month": "2024-05",
+     "visible_filings": 198
+    },
+    {
+     "last_joint_report": "2024-03",
+     "max_weight_error": 0.0,
+     "month": "2024-06",
+     "visible_filings": 209
+    },
+    {
+     "last_joint_report": "2024-03",
+     "max_weight_error": 2.8449465006019636e-15,
+     "month": "2024-07",
+     "visible_filings": 209
+    },
+    {
+     "last_joint_report": "2024-03",
+     "max_weight_error": 2.6853519408120974e-15,
+     "month": "2024-08",
+     "visible_filings": 209
+    },
+    {
+     "last_joint_report": "2024-03",
+     "max_weight_error": 3.2279734440976426e-14,
+     "month": "2024-09",
+     "visible_filings": 209
+    },
+    {
+     "last_joint_report": "2024-06",
+     "max_weight_error": 3.255035130322881e-14,
+     "month": "2024-10",
+     "visible_filings": 220
+    },
+    {
+     "last_joint_report": "2024-06",
+     "max_weight_error": 8.271161533457416e-14,
+     "month": "2024-11",
+     "visible_filings": 220
+    },
+    {
+     "last_joint_report": "2024-09",
+     "max_weight_error": 3.25434124093249e-14,
+     "month": "2024-12",
+     "visible_filings": 231
+    },
+    {
+     "last_joint_report": "2024-09",
+     "max_weight_error": 3.2605862454460066e-14,
+     "month": "2025-01",
+     "visible_filings": 231
+    },
+    {
+     "last_joint_report": "2024-09",
+     "max_weight_error": 3.2529534621517087e-14,
+     "month": "2025-02",
+     "visible_filings": 231
+    },
+    {
+     "last_joint_report": "2024-09",
+     "max_weight_error": 4.299338662860919e-14,
+     "month": "2025-03",
+     "visible_filings": 231
+    },
+    {
+     "last_joint_report": "2024-12",
+     "max_weight_error": 3.162053952010524e-14,
+     "month": "2025-04",
+     "visible_filings": 242
+    },
+    {
+     "last_joint_report": "2024-12",
+     "max_weight_error": 5.6371574075342323e-14,
+     "month": "2025-05",
+     "visible_filings": 242
+    },
+    {
+     "last_joint_report": "2024-12",
+     "max_weight_error": 8.212874824664596e-14,
+     "month": "2025-06",
+     "visible_filings": 242
+    },
+    {
+     "last_joint_report": "2025-03",
+     "max_weight_error": 8.212874824664596e-14,
+     "month": "2025-07",
+     "visible_filings": 253
+    },
+    {
+     "last_joint_report": "2025-03",
+     "max_weight_error": 8.210099267103033e-14,
+     "month": "2025-08",
+     "visible_filings": 253
+    },
+    {
+     "last_joint_report": "2025-03",
+     "max_weight_error": 8.210099267103033e-14,
+     "month": "2025-09",
+     "visible_filings": 253
+    },
+    {
+     "last_joint_report": "2025-06",
+     "max_weight_error": 8.210099267103033e-14,
+     "month": "2025-10",
+     "visible_filings": 264
+    },
+    {
+     "last_joint_report": "2025-06",
+     "max_weight_error": 8.210099267103033e-14,
+     "month": "2025-11",
+     "visible_filings": 264
+    },
+    {
+     "last_joint_report": "2025-06",
+     "max_weight_error": 8.212874824664596e-14,
+     "month": "2025-12",
+     "visible_filings": 264
+    },
+    {
+     "last_joint_report": "2025-09",
+     "max_weight_error": 1.1804446309326977e-13,
+     "month": "2026-01",
+     "visible_filings": 275
+    },
+    {
+     "last_joint_report": "2025-09",
+     "max_weight_error": 3.523015212891778e-13,
+     "month": "2026-02",
+     "visible_filings": 275
+    },
+    {
+     "last_joint_report": "2025-09",
+     "max_weight_error": 1.2542744620702706e-13,
+     "month": "2026-03",
+     "visible_filings": 275
+    },
+    {
+     "last_joint_report": "2025-12",
+     "max_weight_error": 8.229528170033973e-14,
+     "month": "2026-04",
+     "visible_filings": 286
+    },
+    {
+     "last_joint_report": "2025-12",
+     "max_weight_error": 8.229528170033973e-14,
+     "month": "2026-05",
+     "visible_filings": 286
+    },
+    {
+     "last_joint_report": "2025-12",
+     "max_weight_error": 8.229528170033973e-14,
+     "month": "2026-06",
+     "visible_filings": 286
+    },
+    {
+     "last_joint_report": "2026-03",
+     "max_weight_error": 5.87446757904786e-14,
+     "month": "2026-07",
+     "visible_filings": 297
+    },
+    {
+     "last_joint_report": "2026-03",
+     "max_weight_error": 2.236613672046417e-13,
+     "month": "2026-08",
+     "visible_filings": 297
+    },
+    {
+     "last_joint_report": "2026-03",
+     "max_weight_error": 2.1280893713893079e-13,
+     "month": "2026-09",
+     "visible_filings": 297
+    }
+   ],
+   "max_weight_error": 3.523015212891778e-13
+  }
+ },
+ "instruments": 11,
+ "policies": 8,
+ "run": "1d1f391a8c632fa7"
+}

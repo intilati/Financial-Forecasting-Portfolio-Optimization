@@ -1,0 +1,32 @@
+# Local environments, credentials and source downloads
+.venv/
+venv/
+.env
+.env.*
+.private/
+*.pem
+*.key
+
+# Training checkpoints, caches and scratch outputs
+runs/
+*.npz
+*.part
+*.log
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Editor state and local exports
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.zip

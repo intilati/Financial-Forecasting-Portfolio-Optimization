@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strata V3 | Sector allocation lab</title>
+<style>
+:root{--bg:#f4f6f3;--ink:#132b32;--sub:#566d74;--accent:#00675d;--line:#d9e1df;--pale:#e2f3eb;--muted:#668080}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums;background:var(--bg);color:var(--ink)}
+button,select{font:inherit;cursor:pointer;color:inherit;background:white;border:1px solid var(--line);border-radius:7px;padding:7px 13px;font-size:13px;font-weight:550}
+button:hover,select:hover{border-color:var(--accent)}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #fcaa46}a{color:var(--accent);font-weight:550}
+header{background:#102d32;color:#f6faf7}
+.wrap{width:min(1280px,92%);margin:auto}
+.row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.stay{flex-wrap:nowrap}
+.brand{font-size:23px;font-weight:650;letter-spacing:-.7px;display:flex;align-items:center;gap:11px}.mark{width:31px;height:31px}
+.tag{font:600 11px ui-monospace,monospace;letter-spacing:1px;border:1px solid #49696a;border-radius:5px;color:#96e7c0;padding:5px}
+.head{padding:17px 0}.meta{font-size:13px;color:#bfceca;font-weight:400;letter-spacing:0;border-left:1px solid #426067;padding-left:16px;margin-left:8px}
+#download{background:#1f4549;border:1px solid #49696a;color:white}.live{color:#b0d2ce;font-size:12px}
+nav{display:flex;gap:30px;overflow:auto;scrollbar-width:none}
+nav button{flex-shrink:0;background:none;color:#bacac9;padding:10px 0 14px;border:none;border-radius:0;border-bottom:3px solid transparent;font-size:14px}
+nav button.active{color:#aff6d0;border-color:#72d4a5}
+h1,h2,h3,p{margin:0}h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(29px,3.5vw,43px);line-height:1.18;letter-spacing:-1.3px}
+h2{font-size:16px;letter-spacing:-.25px;margin-bottom:4px}h3{font-size:14px}
+small,.sub{color:var(--sub);font-size:12.5px;line-height:1.6}
+p{color:var(--sub);margin-top:6px;line-height:1.6}
+.intro{padding:28px 0 21px}.intro .sub{margin-top:6px}
+.tabs{background:#e5ebe8;padding:4px;border-radius:9px;display:inline-flex;flex-wrap:wrap;gap:1px}
+.tabs button{background:none;border:0;padding:6px 12px;font-size:12px;color:#456065}
+.tabs button.active{background:white;color:var(--ink);box-shadow:0 1px 3px #0002}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.box{padding:21px;background:white;min-width:0;border:1px solid var(--line);border-radius:13px;margin-bottom:16px}
+.card .k{font-size:12px;font-weight:600;color:var(--sub)}
+.value{font-size:clamp(24px,2.6vw,34px);font-weight:580;letter-spacing:-1.3px;margin:7px 0 4px;line-height:1.25}
+.card:first-child{background:#075e55;color:white;border-color:#075e55}.card:first-child .k,.card:first-child small{color:#d0f1e4}
+.split{display:grid;grid-template-columns:minmax(0,1.86fr) minmax(0,1fr);gap:16px}
+.chart{width:100%;min-height:215px}
+.legend{display:flex;gap:9px 15px;flex-wrap:wrap;margin:13px 0 2px;font-size:12px;font-weight:500}
+label{display:flex;align-items:center;gap:6px;cursor:pointer}input[type=checkbox]{margin:0;width:14px;height:14px}
+.tip{background:#e5f2eb;border-left:3px solid #26806e;border-radius:4px 10px 10px 4px;padding:14px 18px;margin-bottom:16px;line-height:1.65;color:#1b4742}
+.scroll{overflow:auto;max-width:100%;margin-top:12px}
+table{border-collapse:collapse;text-align:right;font-size:13px;white-space:nowrap;width:100%}td,th{padding:10px 12px;border-bottom:1px solid #e4ebe8}
+td:first-child,th:first-child{text-align:left}
+tr:last-child td{border-bottom:none}th{font-size:12px;color:var(--sub);font-weight:600;background:#f1f5f3}.pick td{background:#e3f4ec;color:#00574f;font-weight:650}
+.bar{height:6px;border-radius:6px;background:#eef2f0;margin:7px 0 14px}.bar div{height:100%;border-radius:6px}
+.slab{margin:17px 0 15px}.slab .row{font-size:13px}
+.dot{display:inline-block;border-radius:99px;width:9px;height:9px;margin-right:7px}
+.line{padding:11px 0;display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid #e5ebe8;font-size:13px}
+.line:last-child{border:0}.line span{color:var(--sub)}.line b{text-align:right;font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:19px}
+.steps div{border-top:3px solid #72ad9d;padding:12px 0 3px}.steps b{display:block;font-size:17px;margin:5px 0}
+footer{font-size:12px;color:var(--sub);padding:12px 0 28px}#root{min-height:380px}
+@media(max-width:930px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:14px}.card{margin:0}.split{grid-template-columns:1fr;gap:0}.steps{grid-template-columns:1fr 1fr}.meta,.live{display:none}.value{font-size:26px}}
+@media(max-width:600px){.wrap{width:93%}.box{padding:14px}.card{padding:13px 10px}.card small{font-size:11px}.card .k{font-size:11px}.value{font-size:23px}.intro{padding:21px 0 16px}.brand{font-size:21px}nav{gap:21px}nav button{font-size:13px}.steps b{font-size:15px}select{max-width:100%}.sub{font-size:12px}button{font-size:12px}.tabs button{padding:6px 10px}.row{gap:10px}.head{padding:12px 0}}
+</style>
+<script>/*CHARTS*/</script>
+</head>
+<body>
+<header><div class="wrap"><div class="row head stay"><div class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path fill="#a0f5c6" d="M9 3h22l-6 7H3zM7 22h22l-6 7H1z"/><path fill="#39ba9c" d="M4 12h19l6 8H10z"/></svg>Strata <span class="tag">V3</span><span class="meta">Sector allocation lab</span></div><div class="row"><span class="live">SEC Form N-PORT · Historical study</span><button id="download">↓ Metrics CSV</button></div></div><nav aria-label="Research views"></nav></div></header>
+<main class="wrap"><div class="row intro"><div><h1>Portfolio comparison</h1><div class="sub" id="scope"></div></div><div class="tabs" id="windows"><button data-p="development">2023 development</button><button class="active" data-p="evaluation">2024–26 evaluation</button></div></div><section id="root"></section></main>
+<footer class="wrap row"><span>Fund NAV simulation · 11 sector ETFs · No live orders</span><span id="run"></span></footer>
+<script type="application/json" id="study">/*DATA*/</script>
+<script>/*APP*/</script>
+</body></html>

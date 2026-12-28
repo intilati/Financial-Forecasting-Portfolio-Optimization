@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+Dashboard.html text eol=lf -diff linguist-generated=true
+results/*.json text eol=lf linguist-generated=true
+results/*.csv text eol=lf linguist-generated=true

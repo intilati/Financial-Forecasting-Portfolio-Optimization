@@ -1,0 +1,16 @@
+{
+ "hashes": {
+  "PROTOCOL.md": "a80d4be783a1557c2933d6d2a3c33cf5bfddbd8ec4819e190a1b4d291206d807",
+  "config/funds.json": "0f870d62d78e68ed2899b140d6646ab1c8039a45a2762f2f5a4af4894bdf45be",
+  "data/filings.csv": "2d5b482999cc8afa427fadc1b85075c4dbc7581acd1cb7579e4934941be53f0a",
+  "requirements.lock": "9fa95981f72b52223984638cdb1a9835687907baec4d361434bff04a34d8f5a0",
+  "strata/book.py": "4a7923e60d939da7216e54ccce7f96fbec996385157d9385a468c13f86d7af65",
+  "strata/learn.py": "c991694c4e1ab405b4e9b5f246c7b36e2f14a849b4f1662d956cb4dcbb57c6c1",
+  "strata/portfolio.py": "da3f769464908621210a1c414bf954027fbec3d7c41bb2037ba3e0a83b116550",
+  "strata/sec.py": "6938804f89437d1f4b011af2eeae02f85dd0b77e7873560ab66c7bbc786335bd",
+  "strata/study.py": "0f39782c3252946b8743d80af30e311a341a8fc61d80b6e1a928116602b43954",
+  "strata/temporal.py": "4d42f5ec113f7dee863f6e17e2a6c9d8c7967ef809c647880beea02271193a33"
+ },
+ "purpose": "Design fixed before both V3 portfolio evaluations. Local record only.",
+ "timestamp": "2026-12-28T10:58:15.632853+00:00"
+}

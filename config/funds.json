@@ -1,0 +1,13 @@
+{
+ "XLB":["S000006414","C000017600","Materials"],
+ "XLC":["S000062095","C000201048","Communication services"],
+ "XLE":["S000006410","C000017596","Energy"],
+ "XLF":["S000006411","C000017597","Financials"],
+ "XLI":["S000006413","C000017599","Industrials"],
+ "XLK":["S000006415","C000017601","Technology"],
+ "XLP":["S000006409","C000017595","Consumer staples"],
+ "XLRE":["S000051152","C000161049","Real estate"],
+ "XLU":["S000006416","C000017602","Utilities"],
+ "XLV":["S000006412","C000017598","Health care"],
+ "XLY":["S000006408","C000017594","Consumer discretionary"]
+}
