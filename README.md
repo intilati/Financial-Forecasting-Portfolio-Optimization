@@ -1,4 +1,4 @@
-# Strata V3 | Point-in-time ETF forecasting and portfolio optimization
+# Strata V3 | ETF forecasting and portfolio optimization
 
 **Can a forecast based on delayed public filings improve a simple sector portfolio?** Strata reconstructs what an investor could have known before each monthly decision, ranks 11 US sector ETFs and compares eight allocation rules after trading costs.
 
